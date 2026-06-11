@@ -1,0 +1,176 @@
+.account-container {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.account-content {
+  width: 100%;
+  max-width: 360px;
+  margin: 30px;
+  background: #F7F8F9;
+}
+
+.main-heading-container-register {
+  background: #ffffff;
+  padding: 12px 15px;
+  width: 100%;
+}
+
+.main-heading-container-register h2 {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #222;
+  font-size: 20px;
+}
+
+.profile-container,
+.profile-description {
+  background: #F7F8F9;
+  padding: 20px 24px 0;
+}
+
+.profile-container {
+  position: relative;
+  display: flex;
+  gap: 15px;
+}
+
+.profile-img {
+  position: relative;
+}
+
+#profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.profile-img .cam-img {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 27px;
+  height: 27px;
+  cursor: pointer;
+  background: #6C25FF;
+  border-radius: 50%;
+}
+
+.profile-name h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.profile-email h4 {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #777;
+  font-weight: 500;
+}
+
+.profile-description {
+  padding-top: 20px;
+}
+
+.profile-description p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+  font-weight: 500;
+}
+
+.border {
+  border-bottom: 1px dotted #CBCBCB;
+  margin-top: 20px;
+}
+
+.account-content {
+  animation: pageFade 0.4s ease-out;
+}
+
+.main-heading-container-register h2 {
+  animation: fadeInDown 0.4s ease-out;
+}
+
+.profile-container {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+#profile-img {
+  animation: scaleIn 0.4s ease-out;
+}
+
+.profile-name h3 {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.profile-email h4 {
+  animation: fadeIn 0.7s ease-out;
+}
+
+.profile-description {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.border {
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

@@ -1,0 +1,140 @@
+.parent-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+button{
+  font-weight: 700;
+}
+
+.content-container {
+  width: 100%;
+  max-width: 360px;
+  height: 90vh;
+  background: #F7F8F9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+  margin: 15px;
+}
+
+.main-heading-container h2 { 
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #222;
+  font-size: 28px;
+}
+
+.main-container-paragrah p {
+  margin-top: 8px;
+  font-size: 18px;
+  width: 75%;
+  color: #939699;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.priority-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.priority-buttons button {
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+}
+
+.register-btn button {
+  background-color: #6c63ff;
+  color: #fff;
+  font-size: 16px;
+}
+
+.login-btn button {
+  background-color: #d9caff;
+  color: #333;
+  font-size: 16px;
+}
+
+.content-container {
+  animation: pageFadeUp 0.5s ease-out;
+}
+
+.main-heading-container h2 {
+  animation: fadeInDown 0.5s ease-out;
+}
+
+.main-container-paragrah p {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.priority-buttons {
+  animation: fadeInUp 0.7s ease-out;
+}
+
+.priority-buttons button {
+  transition: all 0.2s ease;
+}
+
+.priority-buttons button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(108, 99, 255, 0.2);
+}
+
+.priority-buttons button:active {
+  transform: translateY(0px);
+  box-shadow: none;
+}
+
+@keyframes pageFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
